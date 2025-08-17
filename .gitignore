@@ -36,6 +36,7 @@ pnpm-debug.log*
 Thumbs.db
 
 # Coverage / test outputs
+
 /coverage
 /.nyc_output
 
